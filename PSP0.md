@@ -11,7 +11,7 @@
 ## Project Summary (Resumen del Proyecto)
 
 - *Tiempo Total Planeado:* 2 horas  
-- *Tiempo Total Real:* 4:45 minutos   
+- *Tiempo Total Real:* 4 horas con 45 minutos   
 
 ### Reflexion del Equipo:
 Mientras haciamos la practica nos dimos cuenta de lo importante que es planear las estructuras entre los dos antes de ponerse a tirar codigo. El uso de la aritmetica de apuntadores al principio nos dio algo de travajo para no salirnos de los limites de la matriz. Separar las funciones con paso por valor (para clasificar) y paso por referencia (para modificar las celdas directamente) nos ayudo bastante a mantener el codigo bien organizado y facil de entender para ambos.
