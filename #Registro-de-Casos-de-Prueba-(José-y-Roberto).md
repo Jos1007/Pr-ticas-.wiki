@@ -1,0 +1,5 @@
+| ID Caso | Descripcion del Escenario | Datos de Entrada | Resultado Esperado | Resultado Obtenido | Observaciones |
+| :---: | :--- | :--- | :--- | :--- | :--- |
+| *CP-01* | Equipo con comportamiento normal | PC-01 (ID 0): 2 Accesos Correctos ('C'). Total de fallos = 0. | Estado: *Normal* | Estado: Normal | Funciono bien, como los fallos son menores a 3 no marca alarma. |
+| *CP-02* | Equipo que supera el umbral | PC-02 (ID 1): 4 Contraseñas Incorrectas ('I') y 1 Bloqueado ('B'). Total fallos = 4. | Estado: *[SOSPECHOSO]* | Estado: [SOSPECHOSO] | Como junta 4 fallos ($4 > 3$), se activa la regla y lo marca sospechoso. |
+| *CP-03* | Caso Limite en el valor exacto ($X = 3$) | PC-04 (ID 3): 2 Contraseñas Incorrectas ('I') y 1 Usuario Inexistente ('U'). Total fallos = 3. | Estado: *Normal* | Estado: Normal | Aqui comprochamos que la condicion usa > y no >=. Como 3 no es mayor a 3, se queda como Normal. |
