@@ -25,31 +25,22 @@ flowchart TD
     A([Inicio]) --> B[Inicializar arreglos de eventos e id de equipos]
     B --> C[Inicializar matriz de resumen en ceros]
     C --> D[Imprimir Log de Eventos]
-    
+
     D --> E[i = 0]
     E --> F{¿i < Total Eventos?}
-    
-    F -- Sí --> G[Obtener tipo de evento y equipo en i\n'Aritmética de apuntadores']
-    G --> H[Llamar a obtenerIndiceEvento\n'Paso por valor']
+
+    F -- Sí --> G["Obtener tipo de evento y equipo en i<br/>Aritmética de punteros"]
+    G --> H["Llamar a obtenerIndiceEvento<br/>Paso por valor"]
     H --> I{¿Evento y Equipo válidos?}
-    
-    I -- Sí --> J[Llamar a actualizarContador\n'Paso por referencia']
-    J --> K[i = i + 1]
-    I -- No --> K
-    K --> F
-    
-    F -- No --> L[e = 0]
-    L --> M{¿e < Total Equipos?}
-    
-    M -- Sí --> N[Sumar intentos fallidos:\nContraseña Incorrecta + Usuario Inexistente]
-    N --> O{¿Intentos Fallidos > X?}
-    
-    O -- Sí --> P[Clasificar como SOSPECHOSO]
-    O -- No --> Q[Clasificar como Normal]
-    
-    P --> R[Imprimir fila del equipo con su estado]
-    Q --> R
-    R --> S[e = e + 1]
-    S --> M
-    
-    M -- No --> T([Fin])
+
+    I -- Sí --> J["Incrementar contador en matriz<br/>Aritmética de punteros"]
+    I -- No --> K[Continuar]
+    J --> K
+
+    K --> L[i = i + 1]
+    L --> F
+
+    F -- No --> M[Imprimir Matriz de Resumen]
+    M --> N["Llamar a evaluarAtaquesFuerzaBruta<br/>Paso por referencia"]
+    N --> O[Imprimir Alertas de Seguridad]
+    O --> P([Fin])
