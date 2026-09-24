@@ -20,9 +20,9 @@ Decidimos entre Roberto y yo dejar un valor fijo de X = 3 para aplicar la regla 
 
 ## 4. Diagrama de Flujo del Programa
 
-mermaid
+```mermaid
 flowchart TD
-    A(["Inicio"]) --> B["Inicializar arreglos de eventos e id de equipos"]
+    A["Inicio"] --> B["Inicializar arreglos de eventos e id de equipos"]
     B --> C["Inicializar matriz de resumen en ceros"]
     C --> D["Imprimir Log de Eventos"]
 
@@ -43,4 +43,5 @@ flowchart TD
     F -- No --> M["Imprimir Matriz de Resumen"]
     M --> N["Llamar a evaluarAtaquesFuerzaBruta<br/>Paso por referencia"]
     N --> O["Imprimir Alertas de Seguridad"]
-    O --> P(["Fin"])
+    O --> P["Fin"]
+```
