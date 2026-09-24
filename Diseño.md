@@ -20,27 +20,27 @@ Decidimos entre Roberto y yo dejar un valor fijo de X = 3 para aplicar la regla 
 
 ## 4. Diagrama de Flujo del Programa
 
-```mermaid
+mermaid
 flowchart TD
-    A([Inicio]) --> B[Inicializar arreglos de eventos e id de equipos]
-    B --> C[Inicializar matriz de resumen en ceros]
-    C --> D[Imprimir Log de Eventos]
+    A(["Inicio"]) --> B["Inicializar arreglos de eventos e id de equipos"]
+    B --> C["Inicializar matriz de resumen en ceros"]
+    C --> D["Imprimir Log de Eventos"]
 
-    D --> E[i = 0]
-    E --> F{¿i < Total Eventos?}
+    D --> E["i = 0"]
+    E --> F{"¿i < Total Eventos?"}
 
     F -- Sí --> G["Obtener tipo de evento y equipo en i<br/>Aritmética de punteros"]
     G --> H["Llamar a obtenerIndiceEvento<br/>Paso por valor"]
-    H --> I{¿Evento y Equipo válidos?}
+    H --> I{"¿Evento y Equipo válidos?"}
 
     I -- Sí --> J["Incrementar contador en matriz<br/>Aritmética de punteros"]
-    I -- No --> K[Continuar]
+    I -- No --> K["Continuar"]
     J --> K
 
-    K --> L[i = i + 1]
+    K --> L["i = i + 1"]
     L --> F
 
-    F -- No --> M[Imprimir Matriz de Resumen]
+    F -- No --> M["Imprimir Matriz de Resumen"]
     M --> N["Llamar a evaluarAtaquesFuerzaBruta<br/>Paso por referencia"]
-    N --> O[Imprimir Alertas de Seguridad]
-    O --> P([Fin])
+    N --> O["Imprimir Alertas de Seguridad"]
+    O --> P(["Fin"])
