@@ -49,4 +49,4 @@
 ### Retrospectiva
 - **¿Qué salió bien?:** La validación constante de punteros `NULL` previo al acceso con `->` garantizó la estabilidad del programa.
 - **¿Qué se dificultó?:** La sintaxis de desreferenciación y aritmética de punteros (`*(g->miembros + i)` vs `g->miembros + i`).
-- **Acuerdos del equipo:** Documentar las firmas con `const` desde el inicio para evitar refactorizaciones extensas al final.
+- **Acuerdos del equipo:** El trabajo se realizo solo por José Eduardo :) 
