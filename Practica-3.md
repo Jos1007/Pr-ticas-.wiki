@@ -108,13 +108,4 @@ Sistema en lenguaje C para administrar un refugio de supervivientes, sus recurso
 
 ---
 
-## 5. Reflexiones del Equipo
 
-### Integrante 1 (Jos1007)
-Trabajar en este proyecto me ayudó a consolidar el manejo de estructuras en C, memoria dinámica (`malloc`, `realloc` y `free`) y persistencia segura en archivos binarios mediante temporales y renombrado para evitar datos corruptos. También aprendí a resolver conflictos en Git y mantener el código organizado en el repositorio para facilitar la colaboración y el seguimiento de cambios.
-
-### Integrante 2 ([Nombre del integrante 2])
-*[Espacio para agregar la reflexión del segundo integrante]*
-
-### Integrante 3 ([Nombre del integrante 3])
-*[Espacio para agregar la reflexión del tercer integrante]*
